@@ -21,7 +21,8 @@
 - 🌱 Learning: `DSLMs Domain Specific Language Models` `AirLLM` `Hardware, Software kernel programming` using `Rust`
 - 💬 Ask me about: `Data Engineering` `NLP` `Probability` `High leverage (100x) Perpetuals trading` in `Volatile markets` like `Cryptocurrency`
 - 📚 Reading: `African Fractals: Modern Computing and Indigenous Design`
-- ⚡ Fun fact: `You are visitor # ![Profile views](https://counter.kuber.studio/vaibhavbarmy/dark/count.svg)`
+- ⚡ Fun fact: `You are visitor # `
+  ![Profile views](https://counter.kuber.studio/vaibhavbarmy/dark/count.svg)
 
 ### Tech I use
 

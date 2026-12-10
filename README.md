@@ -18,9 +18,10 @@
 
 ### About me
 - 👷‍♂️ Currently working on: []
-- 🌱 Learning: `DSLMs Domain Specific Language Models` `AirLLM` `Hardware Software interface programming` using `Rust`
-- 💬 Ask me about: `Data Engineering` `NLP` `Probability` `High leverage (100x) Derivatives trading` in `Volatile markets` like `Blockchain`
+- 🌱 Learning: `DSLMs Domain Specific Language Models` `AirLLM` `Hardware, Software kernel programming` using `Rust`
+- 💬 Ask me about: `Data Engineering` `NLP` `Probability` `High leverage (100x) Perpetuals trading` in `Volatile markets` like `Cryptocurrency`
 - 📚 Reading: `African Fractals: Modern Computing and Indigenous Design`
+- ⚡ Fun fact: `You are visitor # ![Profile views](https://counter.kuber.studio/vaibhavbarmy/dark/count.svg)`
 
 ### Tech I use
 
@@ -53,16 +54,3 @@
 
 
 <!--
-**vaibhavbarmy/vaibhavbarmy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
